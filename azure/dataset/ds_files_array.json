@@ -1,0 +1,19 @@
+{
+	"name": "ds_files_array",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureDataLake_LS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "files_array.json",
+				"fileSystem": "raw"
+			}
+		},
+		"schema": {}
+	}
+}
