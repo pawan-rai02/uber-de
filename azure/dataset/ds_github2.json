@@ -1,0 +1,26 @@
+{
+	"name": "ds_github2",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Http_LS",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"p_file": {
+				"type": "String"
+			}
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "HttpServerLocation",
+				"relativeUrl": {
+					"value": "@concat('pawan-rai02/uber-de/main/vs-code/Data/', dataset().p_file, '.json')",
+					"type": "Expression"
+				}
+			}
+		},
+		"schema": {}
+	}
+}

@@ -87,7 +87,7 @@
 							},
 							"inputs": [
 								{
-									"referenceName": "ds_github",
+									"referenceName": "ds_github2",
 									"type": "DatasetReference",
 									"parameters": {
 										"p_file": {
