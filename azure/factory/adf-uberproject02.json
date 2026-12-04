@@ -1,0 +1,16 @@
+{
+	"name": "adf-uberproject02",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastasia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "e7ea1cd6-28eb-477f-a044-f01389a1a17b",
+		"tenantId": "cbdd2a6c-5e2c-483d-b71f-3ab426d13646"
+	}
+}
