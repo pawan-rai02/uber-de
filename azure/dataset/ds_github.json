@@ -16,7 +16,7 @@
 			"location": {
 				"type": "HttpServerLocation",
 				"relativeUrl": {
-					"value": "@pawan-rai02/uber-de/refs/heads/main/vs-code/Data/@{dataset().p_file}",
+					"value": "@concat('pawan-rai02/uber-de/refs/heads/main/vs-code/Data/', dataset().p_file)",
 					"type": "Expression"
 				}
 			}
