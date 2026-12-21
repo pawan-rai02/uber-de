@@ -8,7 +8,7 @@ from pyspark.sql.window import Window
 EH_NAMESPACE                    = 'uberevents0'
 EH_NAME                         = 'ubertopic'
 
-EH_CONN_STR                     = spark.conf.get('connection_string')
+EH_CONN_STR                     = dbutils.secrets.get(scope='uber', key='eventhub-conn-str')
 
 
 # Kafka Consumer configuration
