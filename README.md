@@ -1,5 +1,6 @@
 # Uber Real-Time Data Engineering Project (Azure + Databricks)
 
+
 An end-to-end data platform for Uber-style ride data. It combines **batch** ingestion (historical rides and lookup tables) with **real-time streaming** (rides booked live through a web app). Both land in a **medallion lakehouse** on Azure Databricks and finish as a **star schema** (dimensions + fact) ready for analytics.
 
 For a concept-by-concept explanation with interview notes, see [STUDY_GUIDE.md](STUDY_GUIDE.md).
